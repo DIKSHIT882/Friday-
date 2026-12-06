@@ -1,0 +1,6 @@
+{
+  "appId": "com.friday.assistant",
+  "appName": "FRIDAY",
+  "webDir": "public",
+  "server": { "androidScheme": "https" }
+}
